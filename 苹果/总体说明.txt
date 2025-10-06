@@ -1,0 +1,16 @@
+
+SF Pro
+This neutral, flexible, sans-serif typeface is the system font for iOS, iPadOS, macOS and tvOS. SF Pro features nine weights, variable optical sizes for optimal legibility, four widths, and includes a rounded variant. SF Pro supports over 150 languages across Latin, Greek, and Cyrillic scripts.
+这种中性、灵活的无衬线字体是 iOS、iPadOS、macOS 和 tvOS 的系统字体。SF Pro 拥有九种字重，支持可变光学尺寸以优化可读性，有四种宽度，并包含一个圆润变体。SF Pro 支持拉丁文、希腊文和西里尔文超过 150 种语言。
+
+SF Compact
+Sharing many features with SF Pro, SF Compact features an efficient, compact design that is optimized for small sizes and narrow columns. SF Compact is the system font for watchOS and includes a rounded variant.
+与 SF Pro 共享许多特点，SF Compact 拥有高效紧凑的设计，专为小尺寸和窄列优化。SF Compact 是 watchOS 的系统字体，并包含一个圆润变体。
+
+SF Mono
+This monospaced variant of San Francisco enables alignment between rows and columns of text, and is used in coding environments like Xcode. SF Mono features six weights and supports Latin, Greek, and Cyrillic scripts.
+这种等宽变体的 San Francisco 可以实现文本行列对齐，常用于 Xcode 等编码环境。SF Mono 提供六种字重，支持拉丁文、希腊文和西里尔文。
+
+New York  纽约
+A companion to San Francisco, this serif typeface is based on essential aspects of historical type styles. New York features six weights, supports Latin, Greek, and Cyrillic scripts, and features variable optical sizes allowing it to perform as a traditional reading face at small sizes and a graphic display face at larger sizes.
+作为 San Francisco 的配套字体，这种衬线字体基于历史字体风格的基本要素。New York 提供六种字重，支持拉丁文、希腊文和西里尔文，并具有可变光学尺寸功能，使其在小尺寸下表现为传统阅读字体，在大尺寸下则表现为图形展示字体。

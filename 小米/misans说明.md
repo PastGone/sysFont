@@ -1,0 +1,12 @@
+10种字种
+MiSans-Bold.ttf
+MiSans-Demibold.ttf
+MiSans-ExtraLight.ttf
+MiSans-Heavy.ttf
+MiSans-Light.ttf
+MiSans-Medium.ttf
+MiSans-Normal.ttf
+MiSans-Regular.ttf
+MiSans-Semibold.ttf
+MiSans-Thin.ttf
+有可变字种
